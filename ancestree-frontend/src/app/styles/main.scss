@@ -1,0 +1,33 @@
+@import 'variables';
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    transition: background-color var(--transition), color var(--transition);
+}
+
+#app{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.text-secondary{
+    color: var(--color-text-secondary);
+}
+
+.card{
+    background: var(--color-bg-card);
+    border-radius: var(--radius);
+    box-shadow: 0 2px 8px var(--color-shadow);
+    padding: 1.5rem;
+    transition: background var(--transition), box-shadow var(--transition);
+}
