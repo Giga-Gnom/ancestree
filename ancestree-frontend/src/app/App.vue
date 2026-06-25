@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import ThemeToggle from '@/features/theme/ui/ThemeToggle.vue';
+import { RouterView } from 'vue-router';
 </script>
 
 <template>
@@ -8,6 +9,9 @@ import ThemeToggle from '@/features/theme/ui/ThemeToggle.vue';
     <h1>Ancestree</h1>
     <ThemeToggle/>
     </header>
+    <main>
+      <RouterView/>
+    </main>
   </div>
 </template>
 
