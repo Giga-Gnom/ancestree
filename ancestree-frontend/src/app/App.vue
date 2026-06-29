@@ -14,4 +14,3 @@ import { RouterView } from 'vue-router';
     </main>
   </div>
 </template>
-
